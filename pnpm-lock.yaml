@@ -12,6 +12,15 @@ importers:
         specifier: ^8.0.0
         version: 8.0.0(@types/node@26.6.11)(graphql@16.15.0)(typescript@5.8.3)
 
+  extensions/app-home:
+    dependencies:
+      '@shopify/ui-extensions':
+        specifier: 2026.10.x
+        version: 2026.10.3(@preact/signals@2.11.4(preact@10.29.8))(preact@10.29.8)
+      preact:
+        specifier: ^10.10.x
+        version: 10.29.8
+
   extensions/bundle-guard:
     dependencies:
       '@shopify/shopify_function':
@@ -1219,6 +1228,17 @@ packages:
   '@shopify/shopify_function@2.0.1':
     resolution: {integrity: sha512-MEqIm1RJuF28ppuOqXpPeJ3SDSowtgmDGS5GYZ5j85izovmQ2HxK0oFKZyjmfYMvzZairRKVvHp+YYdPdqdp4g==}
 
+  '@shopify/ui-extensions@2026.10.3':
+    resolution: {integrity: sha512-p/m+Oq1/nSro6Ay5l91+rNjEDyN3EO3cSyTGUwQE2ZuYe/75nmnpgkwfsekm/CEdNJG0ABhOwK/wcFmXImVxSQ==}
+    peerDependencies:
+      '@preact/signals': '*'
+      preact: '*'
+    peerDependenciesMeta:
+      '@preact/signals':
+        optional: true
+      preact:
+        optional: true
+
   '@shopify/ui-extensions@2026.7.4':
     resolution: {integrity: sha512-z0CcCIpQCAYnEJ+A4pW0zW1KdVQZnrD4uZVMWcci8IeCTCF62yYm0k5CZCnwdrP70l2v7ZX3rsy/bGqOjRAbug==}
     peerDependencies:
@@ -1820,6 +1840,9 @@ packages:
 
   header-case@2.0.4:
     resolution: {integrity: sha512-H/vuk5TEEVZwrR0lp2zed9OCo1uAILMlx0JEMgC26rzyJJ3N1v6XkwHHXJQdR2doSjcGPM6OKPYoJgf0plJ11Q==}
+
+  htm@3.1.1:
+    resolution: {integrity: sha512-983Vyg8NwUE7JkZ6NmOqpCZ+sh1bKv2iYTlUkzlWmA5JD2acKoxd4KVxbMmxX/85mtfdnDmTFoNKcg5DGAvxNQ==}
 
   http-proxy-agent@7.0.2:
     resolution: {integrity: sha512-T1gkAiYYDWYx3V5Bmyu7HcfcvL7mUrTWiM6yOfa3PIphViJ/gFPbvidQ+veqSOHci/PxBcDabeUNCzpOODJZig==}
@@ -4104,6 +4127,13 @@ snapshots:
       - supports-color
       - utf-8-validate
 
+  '@shopify/ui-extensions@2026.10.3(@preact/signals@2.11.4(preact@10.29.8))(preact@10.29.8)':
+    dependencies:
+      htm: 3.1.1
+    optionalDependencies:
+      '@preact/signals': 2.11.4(preact@10.29.8)
+      preact: 10.29.8
+
   '@shopify/ui-extensions@2026.7.4(@preact/signals@2.11.4(preact@10.29.8))(preact@10.29.8)':
     dependencies:
       ts-morph: 25.0.1
@@ -4734,6 +4764,8 @@ snapshots:
     dependencies:
       capital-case: 1.0.4
       tslib: 2.9.1
+
+  htm@3.1.1: {}
 
   http-proxy-agent@7.0.2(supports-color@7.2.0):
     dependencies:
