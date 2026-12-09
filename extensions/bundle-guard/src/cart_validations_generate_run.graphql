@@ -1,0 +1,20 @@
+query CartValidationsGenerateRunInput {
+  cart {
+    lines {
+      id
+      quantity
+      packageMarker: attribute(key: "_mws_cart") {
+        value
+      }
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          sku
+          product {
+            hasBundleTag: hasAnyTag(tags: ["bundle-component"])
+          }
+        }
+      }
+    }
+  }
+}

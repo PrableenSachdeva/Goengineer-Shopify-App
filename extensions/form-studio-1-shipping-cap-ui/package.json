@@ -1,0 +1,10 @@
+{
+  "name": "form-studio-1-shipping-cap-ui",
+  "version": "0.0.1",
+  "private": true,
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@shopify/ui-extensions": "~2026.7.0",
+    "preact": "^10.26.0"
+  }
+}

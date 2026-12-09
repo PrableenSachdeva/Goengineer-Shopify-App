@@ -1,0 +1,45 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "Shipping disclaimer"
+handle = "shipping-disclaimer"
+uid = "75112dc7-1195-5e47-0af1-75803ec923aba1a07cbe"
+type = "ui_extension"
+description = "Requires buyers to acknowledge that a $0 shipping option will be billed separately before they can continue."
+
+  [[extensions.targeting]]
+  module = "./src/Checkout.jsx"
+  target = "purchase.checkout.shipping-option-item.render-after"
+
+  # Lets the extension stop the buyer from continuing until the box is checked.
+  # The merchant must also allow "Block progress" for this app block in the checkout editor.
+  [extensions.capabilities]
+  block_progress = true
+  api_access = false
+  network_access = false
+
+  # Editable in the checkout editor without redeploying
+  [extensions.settings]
+    [[extensions.settings.fields]]
+    key = "target_option_title"
+    type = "single_line_text_field"
+    name = "Shipping option title"
+    description = "Exact title of the shipping method that requires acknowledgment. Leave blank to apply to every shipping method that costs $0.00."
+
+    [[extensions.settings.fields]]
+    key = "banner_heading"
+    type = "single_line_text_field"
+    name = "Banner heading"
+    description = "Short heading shown above the checkbox."
+
+    [[extensions.settings.fields]]
+    key = "disclaimer_text"
+    type = "multi_line_text_field"
+    name = "Disclaimer text"
+    description = "Explanation shown to the buyer."
+
+    [[extensions.settings.fields]]
+    key = "checkbox_label"
+    type = "single_line_text_field"
+    name = "Checkbox label"
+    description = "Text next to the checkbox the buyer must tick."

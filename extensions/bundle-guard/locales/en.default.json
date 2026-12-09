@@ -1,0 +1,4 @@
+{
+  "name": "bundle-guard",
+  "description": "Blocks checkout when a bundle-only product is in the cart without its package"
+}

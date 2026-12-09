@@ -1,0 +1,26 @@
+query DeliveryInput {
+  cart {
+    lines {
+      merchandise {
+        __typename
+        ... on ProductVariant {
+          product {
+            hasAnyTag(tags: ["form-studio-1-flat-ship"])
+          }
+        }
+      }
+    }
+    deliveryGroups {
+      deliveryAddress {
+        countryCode
+      }
+      deliveryOptions {
+        handle
+        cost {
+          amount
+          currencyCode
+        }
+      }
+    }
+  }
+}

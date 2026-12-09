@@ -1,0 +1,1 @@
+{"cart":{"lines":[{"merchandise":{"__typename":"ProductVariant","product":{"hasAnyTag":true}}},{"merchandise":{"__typename":"ProductVariant","product":{"hasAnyTag":false}}}],"deliveryGroups":[{"deliveryAddress":{"countryCode":"CA"},"deliveryOptions":[{"handle":"economy","cost":{"amount":"366.00","currencyCode":"USD"}}]}]}}

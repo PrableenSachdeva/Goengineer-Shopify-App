@@ -1,0 +1,12 @@
+api_version = "2026-07"
+
+[[extensions]]
+name = "t:name"
+description = "t:description"
+handle = "form-studio-1-shipping-cap-ui"
+uid = "7863e516-ebc3-da95-283a-a3f0a0d9fe74a0556258"
+type = "ui_extension"
+
+  [[extensions.targeting]]
+  module = "./src/DiscountFunctionSettings.jsx"
+  target = "admin.discount-details.function-settings.render"

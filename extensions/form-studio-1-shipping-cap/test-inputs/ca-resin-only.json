@@ -1,0 +1,1 @@
+{"cart":{"lines":[{"merchandise":{"__typename":"ProductVariant","product":{"hasAnyTag":false}}},{"merchandise":{"__typename":"ProductVariant","product":{"hasAnyTag":false}}}],"deliveryGroups":[{"deliveryAddress":{"countryCode":"CA"},"deliveryOptions":[{"handle":"fedex-international-economy","cost":{"amount":"187.20","currencyCode":"CAD"}}]}]}}
